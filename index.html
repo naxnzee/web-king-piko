@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 🎂</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+
+<div class="bg-decor">
+  <span>💖</span>
+  <span>🌸</span>
+  <span>💐</span>
+  <span>💗</span>
+  <span>🌷</span>
+</div>
+
+<audio id="bgm" src="Intro SCS.mp3" loop></audio>
+
+<!-- OVERLAY OPEN -->
+<div class="overlay open show">
+  <h1>Hai kamu 🎉</h1>
+  <p>Ada sesuatu yang spesial hari ini</p>
+  <button class="bounce" onclick="enter()">Masuk ✨</button>
+</div>
+
+<!-- MAIN -->
+<section class="page1" id="home">
+  <div class="card floating">
+    <h2>Happy Birthday 🎂</h2>
+    <p>Hari ini tentang kamu dan semua cerita indah.</p>
+    <button onclick="next()">Lihat Cerita 💖</button>
+  </div>
+
+  <div class="tenor-gif-embed">
+    <img src="AnimasiLove.gif">
+  </div>
+</section>
+
+<section id="lockscreen" class="page">
+  <div class="lock-card">
+    <h2>Masukkan Password 💕</h2>
+    <input type="password" id="pinInput" maxlength="6" placeholder="••••••">
+    <button id="unlockBtn">Buka 💗</button>
+  </div>
+</section>
+
+<section class="page2" id="story">
+  <h2>Kenangan Kita 🤍</h2>
+
+  <div class="story-card fade-up">
+    <img src="withu-1.jpg">
+    <p>Momen sederhana, tapi selalu bikin senyum.</p>
+  </div>
+
+  
+  <div class="story-card fade-up delay">
+    <img src="withu-2.jpg">
+    <p>Hari yang penuh tawa dan cerita kecil.</p>
+  </div>
+</section>
+
+<section class="page3" id="final">
+  <h2>Selamat Ulang Tahun 🎉</h2>
+  <p class="final-text">
+    Kamu adalah seseorang yang kehadirannya selalu
+    membawa rasa nyaman dan hangat.
+    Semoga semua hal baik selalu datang ke hidupmu.
+  </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
